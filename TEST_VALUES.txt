@@ -1,0 +1,33 @@
+======================================================================
+REAL TEST VALUES FROM ACTUAL DATASET
+======================================================================
+
+📊 TEST CASE 1: Çerçevelik Class
+----------------------------------------------------------------------
+Area:              0.1193
+Perimeter:         0.0337
+Major_Axis_Length: 0.0162
+Solidity:          0.9902
+Extent:            0.7453
+Roundness:         0.8963
+Aspect_Ration:     1.4809
+Compactness:       0.8207
+
+✅ Expected Result: Your seed lies in Çerçevelik class
+
+======================================================================
+
+📊 TEST CASE 2: Ürgüp Sivrisi Class
+----------------------------------------------------------------------
+Area:              0.4145
+Perimeter:         0.4750
+Major_Axis_Length: 0.4968
+Solidity:          0.9893
+Extent:            0.7629
+Roundness:         0.7348
+Aspect_Ration:     2.3757
+Compactness:       0.6471
+
+✅ Expected Result: Your seed lies in Ürgüp Sivrisi class
+
+======================================================================
